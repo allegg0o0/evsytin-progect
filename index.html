@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>GameTips & OS Secrets — главная</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="container">
+    <!-- Шапка с логотипом -->
+    <div class="hero">
+        <div class="logo-wrapper">
+            <div class="logo">
+                <span class="logo-icon">🎮</span>
+                <span class="logo-text">GameTips<span class="logo-accent">OS</span></span>
+            </div>
+            <div class="os-badge-group">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23007ACC'%3E%3Cpath d='M3 12L12 3L21 12L12 21L3 12Z' fill='%23007ACC'/%3E%3C/svg%3E" alt="Windows" class="os-mini-logo" title="Windows">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23000000'%3E%3Cpath d='M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z' fill='%23A2AAAD'/%3E%3C/svg%3E" alt="Apple" class="os-mini-logo" title="macOS">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='10' fill='%23F5A623'/%3E%3C/svg%3E" alt="Linux" class="os-mini-logo" title="Linux">
+            </div>
+        </div>
+        <h1>Советы для игр & <span class="gradient-text">OS-фишки</span></h1>
+        <p>Лайфхаки, хитрости и настройки для Windows, macOS, Linux, а также лучшие гайды по культовым играм</p>
+        <div class="hero-buttons">
+            <a href="details.html" class="btn-details">📖 Подробнее →</a>
+            <a href="#resources" class="btn-outline">🔗 Источники</a>
+        </div>
+    </div>
+
+    <!-- СЕКЦИЯ ИГР С КАРТИНКАМИ -->
+    <div class="section-title">
+        <span class="title-icon">🎯</span>
+        <h2>Популярные игры</h2>
+    </div>
+    <div class="grid">
+        <div class="card">
+            <div class="card-image game-valorant">
+                <div class="card-overlay"></div>
+                <div class="card-badge">FPS</div>
+            </div>
+            <div class="card-header">
+                <span class="icon">🎯</span>
+                <h2>VALORANT / CS2</h2>
+            </div>
+            <ul class="tip-list">
+                <li><span class="tip-bullet">🔫</span><div class="tip-text"><span class="tip-title">Прицел под себя</span><span class="tip-desc">Настройте цвет прицела на ярко-зелёный или циан — контраст с большинством карт максимальный.</span></div></li>
+                <li><span class="tip-bullet">📊</span><div class="tip-text"><span class="tip-title">Миникарта zoom</span><span class="tip-desc">Увеличьте масштаб миникарты в настройках (для CS2 "radar_scale" 0.4–0.5).</span></div></li>
+                <li><span class="tip-bullet">🎧</span><div class="tip-text"><span class="tip-title">HRTF для звука</span><span class="tip-desc">Включите пространственный звук — точное позиционирование шагов.</span></div></li>
+            </ul>
+            <div class="card-footer">
+                <a href="https://valorant.fandom.com/wiki/VALORANT_Wiki" target="_blank" class="source-link">📖 VALORANT Wiki</a>
+                <a href="https://counter-strike.fandom.com/wiki/Counter-Strike_Wiki" target="_blank" class="source-link">📖 CS Wiki</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-image game-minecraft">
+                <div class="card-overlay"></div>
+                <div class="card-badge">Sandbox</div>
+            </div>
+            <div class="card-header">
+                <span class="icon">⛏️</span>
+                <h2>Minecraft</h2>
+            </div>
+            <ul class="tip-list">
+                <li><span class="tip-bullet">🧱</span><div class="tip-text"><span class="tip-title">Ферма опыта</span><span class="tip-desc">Постройте портал в Нижний мир на уровне Y = 0 с водяными лифтами для ифритов.</span></div></li>
+                <li><span class="tip-bullet">⚡</span><div class="tip-text"><span class="tip-title">Шахтерская спешка</span><span class="tip-desc">Используйте зелье ночного зрения для поиска древних обломков.</span></div></li>
+                <li><span class="tip-bullet">🐉</span><div class="tip-text"><span class="tip-title">Эндер-ферма</span><span class="tip-desc">Ферма эндерменов на расстоянии 128+ блоков — лучший опыт.</span></div></li>
+            </ul>
+            <div class="card-footer">
+                <a href="https://minecraft.fandom.com/wiki/Minecraft_Wiki" target="_blank" class="source-link">📖 Minecraft Wiki</a>
+                <a href="https://www.reddit.com/r/Minecraft/" target="_blank" class="source-link">💬 Reddit</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-image game-fortnite">
+                <div class="card-overlay"></div>
+                <div class="card-badge">Battle Royale</div>
+            </div>
+            <div class="card-header">
+                <span class="icon">🏆</span>
+                <h2>Fortnite / Apex</h2>
+            </div>
+            <ul class="tip-list">
+                <li><span class="tip-bullet">🏃</span><div class="tip-text"><span class="tip-title">Скольжение</span><span class="tip-desc">Бег + присед после приземления — ускорение на склонах.</span></div></li>
+                <li><span class="tip-bullet">📦</span><div class="tip-text"><span class="tip-title">Лут-режим Apex</span><span class="tip-desc">Прицеливание при подборе предметов ускоряет пик лута.</span></div></li>
+                <li><span class="tip-bullet">🗺️</span><div class="tip-text"><span class="tip-title">Пинги врагов</span><span class="tip-desc">Отмечайте "враг замечен" — команда увидит направление.</span></div></li>
+            </ul>
+            <div class="card-footer">
+                <a href="https://fortnite.fandom.com/wiki/Fortnite_Wiki" target="_blank" class="source-link">📖 Fortnite Wiki</a>
+                <a href="https://apexlegends.fandom.com/wiki/Apex_Legends_Wiki" target="_blank" class="source-link">📖 Apex Wiki</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-image game-genshin">
+                <div class="card-overlay"></div>
+                <div class="card-badge">RPG</div>
+            </div>
+            <div class="card-header">
+                <span class="icon">✨</span>
+                <h2>Genshin Impact</h2>
+            </div>
+            <ul class="tip-list">
+                <li><span class="tip-bullet">🌍</span><div class="tip-text"><span class="tip-title">Смола и телепорты</span><span class="tip-desc">Планируйте фарм под расписание, телепорт к семи статуям экономит время.</span></div></li>
+                <li><span class="tip-bullet">🧭</span><div class="tip-text"><span class="tip-title">Интерактивная карта</span><span class="tip-desc">Отмечайте окулусы — не потеряетесь в Liyue.</span></div></li>
+                <li><span class="tip-bullet">🎭</span><div class="tip-text"><span class="tip-title">Ротация урона</span><span class="tip-desc">Melt и vape увеличивают урон x2.</span></div></li>
+            </ul>
+            <div class="card-footer">
+                <a href="https://genshin-impact.fandom.com/wiki/Genshin_Impact_Wiki" target="_blank" class="source-link">📖 Genshin Wiki</a>
+                <a href="https://www.hoyolab.com/" target="_blank" class="source-link">🌐 HoYoLAB</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="grid">
+        <div class="card">
+            <div class="card-image game-witcher">
+                <div class="card-overlay"></div>
+                <div class="card-badge">RPG</div>
+            </div>
+            <div class="card-header">
+                <span class="icon">🐺</span>
+                <h2>The Witcher 3</h2>
+            </div>
+            <ul class="tip-list">
+                <li><span class="tip-bullet">⚗️</span><div class="tip-text"><span class="tip-title">Альхимия</span><span class="tip-desc">Зелья и масла обновляются при медитации с любой крепкой водкой.</span></div></li>
+                <li><span class="tip-bullet">🃏</span><div class="tip-text"><span class="tip-title">Гвинт</span><span class="tip-desc">Колода Северных Королевств с шпионами даёт +2 карты за раунд.</span></div></li>
+                <li><span class="tip-bullet">🗡️</span><div class="tip-text"><span class="tip-title">Красные мутагены</span><span class="tip-desc">Добывайте у эндов и альгулей — лучшие для алхимии.</span></div></li>
+            </ul>
+            <div class="card-footer">
+                <a href="https://witcher.fandom.com/wiki/The_Witcher_Wiki" target="_blank" class="source-link">📖 Witcher Wiki</a>
+                <a href="https://www.reddit.com/r/witcher/" target="_blank" class="source-link">💬 Reddit</a>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-image-game cyberpunk-placeholder">
+                <div class="card-overlay"></div>
+                <div class="card-badge">Cyberpunk</div>
+            </div>
+            <div class="card-header">
+                <span class="icon">🌃</span>
+                <h2>Cyberpunk 2077</h2>
+            </div>
+            <ul class="tip-list">
+                <li><span class="tip-bullet">🧬</span><div class="tip-text"><span class="tip-title">Нетраннер билд</span><span class="tip-desc">Оптический камуфляж + короткое замыкание убивают роботов моментально.</span></div></li>
+                <li><span class="tip-bullet">🔧</span><div class="tip-text"><span class="tip-title">Деньги</span><span class="tip-desc">Продавайте оружие с трофеев — миллионы эдди на старте.</span></div></li>
+                <li><span class="tip-bullet">🔫</span><div class="tip-text"><span class="tip-title">Патроны</span><span class="tip-desc">Крафтите патроны в инвентаре — дешевле, чем покупать.</span></div></li>
+            </ul>
+            <div class="card-footer">
+                <a href="https://cyberpunk.fandom.com/wiki/Cyberpunk_Wiki" target="_blank" class="source-link">📖 Cyberpunk Wiki</a>
+                <a href="https://www.cyberpunk.net/" target="_blank" class="source-link">🌐 Официальный сайт</a>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-image game-dota">
+                <div class="card-overlay"></div>
+                <div class="card-badge">MOBA</div>
+            </div>
+            <div class="card-header">
+                <span class="icon">🚀</span>
+                <h2>Dota 2 / LoL</h2>
+            </div>
+            <ul class="tip-list">
+                <li><span class="tip-bullet">⌨️</span><div class="tip-text"><span class="tip-title">Быстрые предметы</span><span class="tip-desc">Настройте быстрое использование для блинков и BKB.</span></div></li>
+                <li><span class="tip-bullet">👁️</span><div class="tip-text"><span class="tip-title">LoL: F-клавиши</span><span class="tip-desc">F2–F5 для обзора союзников.</span></div></li>
+                <li><span class="tip-bullet">🏆</span><div class="tip-text"><span class="tip-title">Денай крипов</span><span class="tip-desc">A+левая кнопка по своим крипам — враг получает меньше опыта.</span></div></li>
+            </ul>
+            <div class="card-footer">
+                <a href="https://dota2.fandom.com/wiki/Dota_2_Wiki" target="_blank" class="source-link">📖 Dota 2 Wiki</a>
+                <a href="https://leagueoflegends.fandom.com/wiki/League_of_Legends_Wiki" target="_blank" class="source-link">📖 LoL Wiki</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ОС С ЛОГОТИПАМИ И ССЫЛКАМИ -->
+    <div class="section-title">
+        <span class="title-icon">💻</span>
+        <h2>Операционные системы</h2>
+    </div>
+    <div class="os-section">
+        <div class="os-grid">
+            <div class="os-card">
+                <div class="os-card-header">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 24 24'%3E%3Cpath d='M3 12L12 3L21 12L12 21L3 12Z' fill='%23007ACC'/%3E%3C/svg%3E" alt="Windows" class="os-logo">
+                    <h3>Windows 10/11</h3>
+                </div>
+                <ul class="os-tips">
+                    <li>🔹 <strong>God Mode:</strong> <code>GodMode.{ED7BA470-8E54-465E-825C-99712043E01C}</code> — все настройки в одной папке.</li>
+                    <li>🔹 <strong>Быстрый запуск:</strong> Win + X → Управление электропитанием → включите быстрый запуск.</li>
+                    <li>🔹 <strong>Буфер обмена:</strong> Win + V — история до 25 элементов.</li>
+                    <li>🔹 <strong>Виртуальные столы:</strong> Win + Tab → новый стол.</li>
+                </ul>
+                <div class="os-footer">
+                    <a href="https://learn.microsoft.com/ru-ru/windows/" target="_blank" class="source-link">📘 Microsoft Docs</a>
+                    <a href="https://www.reddit.com/r/Windows11/" target="_blank" class="source-link">💬 r/Windows11</a>
+                </div>
+            </div>
+            <div class="os-card">
+                <div class="os-card-header">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 24 24'%3E%3Cpath d='M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z' fill='%23A2AAAD'/%3E%3C/svg%3E" alt="macOS" class="os-logo">
+                    <h3>macOS Sonoma+</h3>
+                </div>
+                <ul class="os-tips">
+                    <li>🔹 <strong>Горячие углы:</strong> Mission Control → быстрый доступ к рабочему столу.</li>
+                    <li>🔹 <strong>Скрытые файлы:</strong> <code>defaults write com.apple.Finder AppleShowAllFiles YES</code></li>
+                    <li>🔹 <strong>Quick Look:</strong> выберите файл и нажмите Пробел.</li>
+                    <li>🔹 <strong>Сброс NVRAM:</strong> Option+Cmd+P+R при загрузке (Intel Mac).</li>
+                </ul>
+                <div class="os-footer">
+                    <a href="https://support.apple.com/macos" target="_blank" class="source-link">🍎 Apple Support</a>
+                    <a href="https://www.reddit.com/r/MacOS/" target="_blank" class="source-link">💬 r/MacOS</a>
+                </div>
+            </div>
+            <div class="os-card">
+                <div class="os-card-header">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='10' fill='%23F5A623'/%3E%3C/svg%3E" alt="Linux" class="os-logo">
+                    <h3>Linux (Ubuntu/Arch)</h3>
+                </div>
+                <ul class="os-tips">
+                    <li>🔹 <strong>Gamemode:</strong> <code>sudo apt install gamemode</code> → <code>gamemoderun %command%</code> в Steam.</li>
+                    <li>🔹 <strong>Драйверы NVIDIA:</strong> <code>sudo ubuntu-drivers autoinstall</code></li>
+                    <li>🔹 <strong>Swappiness=10:</strong> отредактируйте /etc/sysctl.conf</li>
+                    <li>🔹 <strong>Proton GE:</strong> лучшая совместимость с играми.</li>
+                </ul>
+                <div class="os-footer">
+                    <a href="https://wiki.archlinux.org/" target="_blank" class="source-link">📖 Arch Wiki</a>
+                    <a href="https://wiki.ubuntu.com/" target="_blank" class="source-link">📖 Ubuntu Wiki</a>
+                    <a href="https://www.protondb.com/" target="_blank" class="source-link">🐧 ProtonDB</a>
+                </div>
+            </div>
+            <div class="os-card">
+                <div class="os-card-header">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 24 24'%3E%3Cpath d='M12 2L15 9H22L16 14L19 21L12 16.5L5 21L8 14L2 9H9L12 2Z' fill='%2366CCFF'/%3E%3C/svg%3E" alt="Steam Deck" class="os-logo">
+                    <h3>Steam Deck</h3>
+                </div>
+                <ul class="os-tips">
+                    <li>🔹 <strong>40 Гц режим:</strong> баланс батареи и плавности.</li>
+                    <li>🔹 <strong>Proton GE:</strong> через ProtonUp-Qt.</li>
+                    <li>🔹 <strong>CryoUtilities:</strong> тонкая настройка памяти.</li>
+                </ul>
+                <div class="os-footer">
+                    <a href="https://steamcommunity.com/groups/steamdeck" target="_blank" class="source-link">🎮 Steam Community</a>
+                    <a href="https://www.reddit.com/r/SteamDeck/" target="_blank" class="source-link">💬 r/SteamDeck</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- УНИВЕРСАЛЬНЫЕ СОВЕТЫ И РЕСУРСЫ -->
+    <div class="section-title" id="resources">
+        <span class="title-icon">🔗</span>
+        <h2>Полезные ресурсы и источники</h2>
+    </div>
+    <div class="resources-grid">
+        <div class="resource-card">
+            <div class="resource-icon">🎮</div>
+            <h3>Игровые вики</h3>
+            <p>Самые полные базы знаний по играм</p>
+            <div class="resource-links">
+                <a href="https://fandom.com/" target="_blank">Fandom Wiki</a>
+                <a href="https://gamepedia.com/" target="_blank">Gamepedia</a>
+                <a href="https://www.ign.com/wikis" target="_blank">IGN Guides</a>
+            </div>
+        </div>
+        <div class="resource-card">
+            <div class="resource-icon">🐧</div>
+            <h3>Linux для геймеров</h3>
+            <p>Совместимость и оптимизация</p>
+            <div class="resource-links">
+                <a href="https://www.protondb.com/" target="_blank">ProtonDB</a>
+                <a href="https://www.gamingonlinux.com/" target="_blank">GamingOnLinux</a>
+                <a href="https://lutris.net/" target="_blank">Lutris</a>
+            </div>
+        </div>
+        <div class="resource-card">
+            <div class="resource-icon">🪟</div>
+            <h3>Windows оптимизация</h3>
+            <p>Настройки для максимальной производительности</p>
+            <div class="resource-links">
+                <a href="https://www.techpowerup.com/forums/forums/windows.19/" target="_blank">TechPowerUp</a>
+                <a href="https://github.com/awesome-windows11/awesome-windows11" target="_blank">Awesome Windows 11</a>
+            </div>
+        </div>
+        <div class="resource-card">
+            <div class="resource-icon">🍎</div>
+            <h3>macOS для игр</h3>
+            <p>Игры на Apple Silicon</p>
+            <div class="resource-links">
+                <a href="https://www.applegamingwiki.com/" target="_blank">Apple Gaming Wiki</a>
+                <a href="https://www.reddit.com/r/macgaming/" target="_blank">r/macgaming</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="sources-section">
+        <h3>📚 Использованные источники информации</h3>
+        <div class="sources-list">
+            <a href="https://en.wikipedia.org/wiki/Video_game" target="_blank">Wikipedia — Видеоигры</a>
+            <a href="https://en.wikipedia.org/wiki/Operating_system" target="_blank">Wikipedia — Операционные системы</a>
+            <a href="https://www.reddit.com/r/buildapc/" target="_blank">r/buildapc</a>
+            <a href="https://steamcommunity.com/" target="_blank">Steam Community</a>
+            <a href="https://www.pcgamer.com/" target="_blank">PC Gamer</a>
+            <a href="https://www.rockpapershotgun.com/" target="_blank">Rock Paper Shotgun</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>🎲 GameTips & OS • Все советы собраны из открытых источников • <a href="details.html">Подробные гайды →</a></p>
+        <p class="disclaimer">⚠️ Информация носит ознакомительный характер. Все ссылки ведут на официальные и авторитетные ресурсы.</p>
+    </footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

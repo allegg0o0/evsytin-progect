@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Подробные гайды — GameTips & OS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <div class="hero">
+        <div class="logo-wrapper">
+            <div class="logo">
+                <span class="logo-icon">📖</span>
+                <span class="logo-text">GameTips<span class="logo-accent">OS</span></span>
+            </div>
+        </div>
+        <h1>Глубокие гайды для <span class="gradient-text">Windows, macOS и Linux</span></h1>
+        <p>Расширенные советы, настройки производительности и скрытые функции</p>
+        <div class="hero-buttons">
+            <a href="index.html" class="back-link">← Вернуться на главную</a>
+            <a href="#sources-bottom" class="btn-outline">📚 Источники</a>
+        </div>
+    </div>
+
+    <div class="guide-card">
+        <div class="guide-header">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 24 24'%3E%3Cpath d='M3 12L12 3L21 12L12 21L3 12Z' fill='%23007ACC'/%3E%3C/svg%3E" alt="Windows" class="guide-os-icon">
+            <h2>Windows 11 — максимальная производительность для игр</h2>
+        </div>
+        <p>Настройте ОС, чтобы выжать максимум из железа без риска стабильности.</p>
+        <ul class="guide-list">
+            <li>🔹 <strong>Режим игр:</strong> Параметры → Игры → Режим игры → ВКЛ. Отключите "Запись игр" в фоне.</li>
+            <li>🔹 <strong>Графический планировщик (HAGS):</strong> Параметры → Экран → Графика → Включить.</li>
+            <li>🔹 <strong>Отключение визуальных эффектов:</strong> Система → Доп. параметры → Быстродействие → отключить анимации.</li>
+            <li>🔹 <strong>Блокировка телеметрии:</strong> O&O ShutUp10++ — снижает фоновую нагрузку.</li>
+        </ul>
+        <div class="guide-sources">
+            <span class="sources-label">🔗 Источники:</span>
+            <a href="https://learn.microsoft.com/ru-ru/windows/" target="_blank">Microsoft Docs</a>
+            <a href="https://www.techpowerup.com/forums/forums/windows.19/" target="_blank">TechPowerUp</a>
+        </div>
+    </div>
+
+    <div class="guide-card">
+        <div class="guide-header">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 24 24'%3E%3Cpath d='M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z' fill='%23A2AAAD'/%3E%3C/svg%3E" alt="macOS" class="guide-os-icon">
+            <h2>macOS — оптимизация для творчества и игр</h2>
+        </div>
+        <p>Ускорение интерфейса, управление памятью и продление жизни батареи.</p>
+        <ul class="guide-list">
+            <li>🔹 <strong>Сброс NVRAM/SMC (Intel Mac):</strong> Option+Cmd+P+R при загрузке.</li>
+            <li>🔹 <strong>Ускорение Dock:</strong> <code>defaults write com.apple.dock autohide-time-modifier -float 0.4 && killall Dock</code></li>
+            <li>🔹 <strong>Мониторинг температуры:</strong> Macs Fan Control — избегайте троттлинга.</li>
+            <li>🔹 <strong>Low Power Mode на M-чипах:</strong> для игр на батарее.</li>
+        </ul>
+        <div class="guide-sources">
+            <span class="sources-label">🔗 Источники:</span>
+            <a href="https://support.apple.com/macos" target="_blank">Apple Support</a>
+            <a href="https://www.applegamingwiki.com/" target="_blank">Apple Gaming Wiki</a>
+        </div>
+    </div>
+
+    <div class="guide-card">
+        <div class="guide-header">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='10' fill='%23F5A623'/%3E%3C/svg%3E" alt="Linux" class="guide-os-icon">
+            <h2>Linux — гейминг и тюнинг (Ubuntu / Arch)</h2>
+        </div>
+        <p>Как настроить систему для плавного запуска Windows-игр.</p>
+        <ul class="guide-list">
+            <li>🔹 <strong>Драйверы NVIDIA:</strong> <code>sudo add-apt-repository ppa:graphics-drivers/ppa && sudo apt install nvidia-driver-545</code></li>
+            <li>🔹 <strong>Feral GameMode:</strong> <code>sudo apt install gamemode</code> → <code>gamemoderun %command%</code> в Steam.</li>
+            <li>🔹 <strong>MangoHud:</strong> мониторинг FPS и температуры.</li>
+            <li>🔹 <strong>Proton GE для Arch:</strong> из AUR для лучшей совместимости.</li>
+        </ul>
+        <div class="guide-sources">
+            <span class="sources-label">🔗 Источники:</span>
+            <a href="https://wiki.archlinux.org/" target="_blank">Arch Wiki</a>
+            <a href="https://www.protondb.com/" target="_blank">ProtonDB</a>
+            <a href="https://www.gamingonlinux.com/" target="_blank">GamingOnLinux</a>
+        </div>
+    </div>
+
+    <div class="guide-card">
+        <div class="guide-header">
+            <span class="guide-os-icon" style="font-size: 2rem;">⚖️</span>
+            <h2>Сравнение ОС — что выбрать для игр в 2025?</h2>
+        </div>
+        <ul class="guide-list">
+            <li>✅ <strong>Windows 11:</strong> Лучшая совместимость, DirectX 12 Ultimate, AutoHDR.</li>
+            <li>✅ <strong>macOS:</strong> Отличная оптимизация для про-приложений, растущая библиотека игр.</li>
+            <li>✅ <strong>Linux + Proton:</strong> 80% игр Steam работают, полный контроль над системой.</li>
+            <li>✅ <strong>Steam Deck:</strong> Идеально для портативного гейминга.</li>
+        </ul>
+    </div>
+
+    <div class="sources-bottom" id="sources-bottom">
+        <h3>📚 Полный список использованных источников</h3>
+        <div class="sources-grid-bottom">
+            <div class="source-group">
+                <h4>🎮 Игровые вики</h4>
+                <a href="https://valorant.fandom.com/" target="_blank">VALORANT Wiki</a>
+                <a href="https://counter-strike.fandom.com/" target="_blank">CS Wiki</a>
+                <a href="https://minecraft.fandom.com/" target="_blank">Minecraft Wiki</a>
+                <a href="https://fortnite.fandom.com/" target="_blank">Fortnite Wiki</a>
+                <a href="https://apexlegends.fandom.com/" target="_blank">Apex Legends Wiki</a>
+                <a href="https://genshin-impact.fandom.com/" target="_blank">Genshin Impact Wiki</a>
+                <a href="https://witcher.fandom.com/" target="_blank">Witcher Wiki</a>
+                <a href="https://cyberpunk.fandom.com/" target="_blank">Cyberpunk Wiki</a>
+                <a href="https://dota2.fandom.com/" target="_blank">Dota 2 Wiki</a>
+                <a href="https://leagueoflegends.fandom.com/" target="_blank">LoL Wiki</a>
+            </div>
+            <div class="source-group">
+                <h4>🐧 Linux ресурсы</h4>
+                <a href="https://wiki.archlinux.org/" target="_blank">Arch Linux Wiki</a>
+                <a href="https://wiki.ubuntu.com/" target="_blank">Ubuntu Wiki</a>
+                <a href="https://www.protondb.com/" target="_blank">ProtonDB</a>
+                <a href="https://www.gamingonlinux.com/" target="_blank">GamingOnLinux</a>
+                <a href="https://lutris.net/" target="_blank">Lutris</a>
+            </div>
+            <div class="source-group">
+                <h4>🪟 Windows ресурсы</h4>
+                <a href="https://learn.microsoft.com/ru-ru/windows/" target="_blank">Microsoft Docs</a>
+                <a href="https://www.techpowerup.com/" target="_blank">TechPowerUp</a>
+                <a href="https://github.com/awesome-windows11/awesome-windows11" target="_blank">Awesome Windows 11</a>
+            </div>
+            <div class="source-group">
+                <h4>🍎 macOS ресурсы</h4>
+                <a href="https://support.apple.com/macos" target="_blank">Apple Support</a>
+                <a href="https://www.applegamingwiki.com/" target="_blank">Apple Gaming Wiki</a>
+                <a href="https://www.reddit.com/r/macgaming/" target="_blank">r/macgaming</a>
+            </div>
+            <div class="source-group">
+                <h4>🌐 Общие ресурсы</h4>
+                <a href="https://en.wikipedia.org/wiki/Video_game" target="_blank">Wikipedia — Видеоигры</a>
+                <a href="https://en.wikipedia.org/wiki/Operating_system" target="_blank">Wikipedia — ОС</a>
+                <a href="https://www.reddit.com/r/buildapc/" target="_blank">r/buildapc</a>
+                <a href="https://steamcommunity.com/" target="_blank">Steam Community</a>
+                <a href="https://www.pcgamer.com/" target="_blank">PC Gamer</a>
+                <a href="https://www.rockpapershotgun.com/" target="_blank">Rock Paper Shotgun</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        🎮 Все гайды основаны на проверенных источниках. <a href="index.html">Вернуться к советам по играм →</a>
+    </footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
