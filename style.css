@@ -93,13 +93,14 @@ html {
 .card-overlay { position: absolute; inset: 0; background: linear-gradient(135deg, rgba(0,0,0,0.3), rgba(0,0,0,0.6)); }
 .card-badge { position: absolute; top: 12px; right: 12px; background: #ff7b2c; padding: 4px 12px; border-radius: 20px; font-size: 0.7rem; font-weight: 600; z-index: 2; }
 
-.game-valorant { background: url(/val.png);}
-.game-minecraft { background: url(/mine.png);} 
-.game-fortnite { background: url(/for.png);}
-.game-genshin { background: url(/gen.png);}
-.game-witcher { background: url(/be.png);}
+.game-valorant { background-image: url('val.png'); background-size: cover; background-position: center; }
+.game-minecraft { background-image: url('mine.png'); background-size: cover; background-position: center; }
+.game-fortnite { background-image: url('for.png'); background-size: cover; background-position: center; }
+.game-genshin { background-image: url('gen.png'); background-size: cover; background-position: center; }
+.game-witcher { background-image: url('be.png'); background-size: cover; background-position: center; }
 .cyberpunk-placeholder { background: linear-gradient(135deg, #ff0066, #6600cc); }
-.game-dota { background: url(/do.png);}
+.game-dota { background-image: url('do.png'); background-size: cover; background-position: center; }
+
 
 
 .card-header { padding: 1.2rem 1.5rem 0.5rem; display: flex; align-items: center; gap: 10px; }
